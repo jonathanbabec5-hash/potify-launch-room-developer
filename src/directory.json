@@ -1,22 +1,27 @@
 [
   {
     "name": "Project Reclaim",
-    "url": "https://potify-reclaim.wile-e-coyot.chatgpt.site"
+    "url": "https://potify-reclaim.wile-e-coyot.chatgpt.site",
+    "first_action": "Read how the scan works before connecting a wallet."
   },
   {
     "name": "Public Record",
-    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/"
+    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/",
+    "first_action": "Read the Cycle One launch record."
   },
   {
     "name": "Plant Doctor",
-    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/plant-doctor"
+    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/plant-doctor",
+    "first_action": "Choose a visible symptom and begin a plant assessment."
   },
   {
     "name": "Vape God",
-    "url": "https://potifywebsite.com/vape-god/"
+    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/vape-god/",
+    "first_action": "Start a practice round in the browser."
   },
   {
     "name": "White Paper",
-    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/whitepaper"
+    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/whitepaper",
+    "first_action": "Read the fixed supply and allocation section."
   }
 ]
