@@ -30,6 +30,18 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 
 Choose a project from the launch directory. Open http://127.0.0.1:8000/ in a browser. 
 
+### Public destinations checked December 3, 2026
+
+On December 3, 2026, signed-out requests reached the public record, white paper, interactive Plant Doctor and Project Reclaim. The former Vape God deployment returned 404. The browser game now has its own Launch Room route.
+
+| Destination | First action |
+| --- | --- |
+| Project Reclaim | Read how the scan works before connecting a wallet. |
+| Public Record | Read the Cycle One launch record. |
+| Plant Doctor | Choose a visible symptom and begin a plant assessment. |
+| Vape God | Start a practice round in the browser. |
+| White Paper | Read the fixed supply and allocation section. |
+
 ### Developer entry points
 
 The recovered navigation component contains the actual project tabs. The portable sample renders those tabs and documents how the original routes fit together. Explore `historical/`, `public/`, `src/`, `tests/` in the full tree.

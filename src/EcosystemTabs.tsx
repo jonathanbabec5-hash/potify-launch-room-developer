@@ -4,7 +4,7 @@ const tabs = [
   { id: "reclaim", label: "Project Reclaim", href: "https://potify-reclaim.wile-e-coyot.chatgpt.site", external: true },
   { id: "record", label: "Public Record", href: "/" },
   { id: "doctor", label: "Plant Doctor", href: "/plant-doctor" },
-  { id: "game", label: "Vape God", href: "https://potifywebsite.com/vape-god/", external: true },
+  { id: "game", label: "Vape God", href: "/vape-god/" },
   { id: "paper", label: "White Paper", href: "/whitepaper" },
 ] as const;
 
